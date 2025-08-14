@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>نمونه‌کار محمد | Frontend Developer</title>
+  <meta name="description" content="نمونه‌کار و رزومه آنلاین محمد؛ توسعه‌دهنده فرانت‌اند. مهارت‌ها، پروژه‌ها و راه‌های ارتباطی." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  <style>
+    :root{
+      /* شخصی‌سازی تِم با CSS Variables بدون نیاز به Sass */
+      --brand-primary: #6a1b9a;   /* بنفش تیره */
+      --brand-primary-600:#5a1486;
+      --brand-accent:  #ff6f3d;   /* نارنجی */
+      --brand-bg:      #0f1020;   /* پس‌زمینهٔ تیره مدرن */
+      --brand-card:    #17182d;   /* کارت‌ها */
+      --brand-text:    #e9eaf6;   /* متن اصلی */
+
+      /* همسان‌سازی با متغیرهای بوت‌استرپ */
+      --bs-body-bg: var(--brand-bg);
+      --bs-body-color: var(--brand-text);
+      --bs-primary: var(--brand-primary);
+      --bs-primary-rgb: 106,27,154;
+      --bs-link-color: var(--brand-accent);
+      --bs-link-hover-color: #ff8340;
+      --bs-border-color: #2a2c4a;
+      --bs-success: #22c55e;
+      --bs-warning: #f59e0b;
+    }
+
+    body{ font-family: "Vazirmatn", system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji"; }
+
+    /* کارت‌ها و عناصر */
+    .card{
+      background: var(--brand-card);
+      border: 1px solid var(--bs-border-color);
+      border-radius: 1rem;
+    }
+    .btn-primary{
+      background: linear-gradient(135deg, var(--brand-primary) 0%, var(--brand-primary-600) 100%);
+      border: none;
+    }
+    .btn-primary:hover{ filter: brightness(1.05); }
+
+    .btn-accent{
+      background: var(--brand-accent);
+      color: #0b0b12;
+      border: none;
+    }
+    .btn-accent:hover{ filter: brightness(1.05); }
+
+    .section{ padding: 5rem 0; }
+    .heading-underline{
+      width: 80px; height: 4px; border-radius: 999px; background: var(--brand-accent);
+      margin-inline: auto; margin-top: .75rem;
+    }
+
+    /* هِرو */
+    .hero{
+      position: relative;
+      background: radial-gradient(1200px 500px at 80% -10%, rgba(255,111,61,.15), transparent 60%),
+                  radial-gradient(900px 400px at -10% 30%, rgba(106,27,154,.25), transparent 60%);
+    }
+    .glow{ box-shadow: 0 0 0 0 rgba(255,111,61,.7); animation: pulse 2.4s infinite; }
+    @keyframes pulse{ 0%{ box-shadow: 0 0 0 0 rgba(255,111,61,.5);} 70%{ box-shadow: 0 0 0 24px rgba(255,111,61,0);} 100%{ box-shadow: 0 0 0 0 rgba(255,111,61,0);} }
+
+    /* ناوبری شیشه‌ای */
+    .navbar{ backdrop-filter: saturate(160%) blur(8px); background: rgba(20,21,40,.6)!important; border-bottom: 1px solid var(--bs-border-color); }
+
+    /* پروگرس‌بارهای مهارت */
+    .progress{ background-color: #232544; height: 10px; border-radius: 999px; }
+    .progress-bar{ border-radius: 999px; }
+
+    /* لینک‌های اجتماعی */
+    .social a{ display:inline-flex; align-items:center; justify-content:center; width:40px; height:40px; border-radius:50%; background:#22234a; border:1px solid var(--bs-border-color); color:#cfd0ff; }
+    .social a:hover{ background: var(--brand-accent); color:#0b0b12; }
+
+    /* فوتر */
+    footer{ border-top:1px solid var(--bs-border-color); background: #12132a; }
+
+    /* اسکرول نرم */
+    html{ scroll-behavior:smooth; }
+  </style>
+</head>
+<body>
+
+  <!-- ناوبری -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-white" href="#home">محمد | Frontend</a>
+      <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link text-white-50" href="#skills">مهارت‌ها</a></li>
+          <li class="nav-item"><a class="nav-link text-white-50" href="#projects">پروژه‌ها</a></li>
+          <li class="nav-item"><a class="nav-link text-white-50" href="#contact">تماس</a></li>
+          <li class="nav-item ms-lg-3"><a class="btn btn-accent" href="#projects">مشاهده نمونه‌کار</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- هرو -->
+  <header id="home" class="hero section pt-6">
+    <div class="container pt-5">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6 order-lg-2 text-center">
+          <img src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?q=80&w=900&auto=format&fit=crop" alt="محمد – Frontend Developer" class="img-fluid rounded-4 glow" style="max-width: 420px;">
+        </div>
+        <div class="col-lg-6 order-lg-1">
+          <span class="badge bg-primary-subtle text-primary mb-3">در دسترس برای همکاری</span>
+          <h1 class="display-5 fw-bold">سلام، من <span style="color:var(--brand-accent)">محمد</span> هستم؛ توسعه‌دهندهٔ فرانت‌اند</h1>
+          <p class="lead text-white-50 mt-3">روی ساخت رابط‌های کاربری سریع، واکنش‌گرا و تمیز با Bootstrap، Tailwind و React تمرکز دارم.</p>
+          <div class="mt-4 d-flex gap-3 flex-wrap">
+            <a href="#contact" class="btn btn-primary btn-lg">شروع همکاری</a>
+            <a href="#projects" class="btn btn-outline-light btn-lg">دیدن پروژه‌ها</a>
+          </div>
+          <div class="social mt-4 d-flex gap-2">
+            <a href="https://github.com/" aria-label="GitHub"><i class="bi bi-github"></i></a>
+            <a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="mailto:mohammadtorfi96@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- مهارت‌ها -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">مهارت‌ها</h2>
+        <div class="heading-underline"></div>
+        <p class="text-white-50 mt-3">مهم‌ترین ابزارها و فناوری‌هایی که با آن‌ها کار می‌کنم.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 p-3">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3 gap-3">
+                <span class="btn btn-accent btn-sm rounded-pill px-3">HTML/CSS</span>
+                <span class="text-white-50">ریسپانسیو، Flex/Grid</span>
+              </div>
+              <div class="mb-2 small">تسلط</div>
+              <div class="progress"><div class="progress-bar bg-success" style="width: 90%"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 p-3">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3 gap-3">
+                <span class="btn btn-accent btn-sm rounded-pill px-3">JavaScript</span>
+                <span class="text-white-50">ES6، DOM، API</span>
+              </div>
+              <div class="mb-2 small">تسلط</div>
+              <div class="progress"><div class="progress-bar" style="width: 80%; background: var(--brand-accent)"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 p-3">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3 gap-3">
+                <span class="btn btn-accent btn-sm rounded-pill px-3">Bootstrap 5</span>
+                <span class="text-white-50">Utility & Components</span>
+              </div>
+              <div class="mb-2 small">تسلط</div>
+              <div class="progress"><div class="progress-bar bg-primary" style="width: 85%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- پروژه‌ها -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">پروژه‌ها</h2>
+        <div class="heading-underline"></div>
+        <p class="text-white-50 mt-3">چند نمونه از کارهای اخیر من با طراحی سفارشی و ریسپانسیو.</p>
+      </div>
+      <div class="row g-4">
+        <!-- Card 1 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Landing Page" />
+            <div class="card-body">
+              <h5 class="card-title">Landing Page فروشگاهی</h5>
+              <p class="card-text text-white-50 small">طراحی با Bootstrap Grid، انیمیشن‌های سبک و رنگ‌بندی اختصاصی.</p>
+              <div class="d-flex gap-2">
+                <span class="badge bg-primary-subtle text-primary">Bootstrap</span>
+                <span class="badge bg-secondary">Responsive</span>
+              </div>
+            </div>
+            <div class="card-footer bg-transparent border-0 d-flex gap-2">
+              <a class="btn btn-primary w-100" href="#">مشاهده دمو</a>
+              <a class="btn btn-outline-light w-100" href="#">سورس کد</a>
+            </div>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Dashboard" />
+            <div class="card-body">
+              <h5 class="card-title">داشبورد مدیریتی</h5>
+              <p class="card-text text-white-50 small">کامپوننت‌های آمادهٔ Bootstrap + چارت سبک با رنگ سفارشی.</p>
+              <div class="d-flex gap-2">
+                <span class="badge bg-primary-subtle text-primary">Bootstrap</span>
+                <span class="badge bg-secondary">Utilities</span>
+              </div>
+            </div>
+            <div class="card-footer bg-transparent border-0 d-flex gap-2">
+              <a class="btn btn-primary w-100" href="#">مشاهده دمو</a>
+              <a class="btn btn-outline-light w-100" href="#">سورس کد</a>
+            </div>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Portfolio" />
+            <div class="card-body">
+              <h5 class="card-title">وب‌سایت شخصی</h5>
+              <p class="card-text text-white-50 small">همین صفحه: تِم سفارشی، RTL، واکنش‌گرا و آماده انتشار.</p>
+              <div class="d-flex gap-2">
+                <span class="badge bg-primary-subtle text-primary">RTL</span>
+                <span class="badge bg-secondary">Responsive</span>
+              </div>
+            </div>
+            <div class="card-footer bg-transparent border-0 d-flex gap-2">
+              <a class="btn btn-primary w-100" href="#">مشاهده دمو</a>
+              <a class="btn btn-outline-light w-100" href="#">سورس کد</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- تماس -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">ارتباط با من</h2>
+        <div class="heading-underline"></div>
+        <p class="text-white-50 mt-3">برای همکاری یا گفتگو، فرم زیر را پر کنید یا در شبکه‌های اجتماعی پیام بدهید.</p>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="card p-4">
+            <form id="contactForm" class="row g-3">
+              <div class="col-md-6">
+                <label for="name" class="form-label">نام</label>
+                <input type="text" class="form-control" id="name" required>
+              </div>
+              <div class="col-md-6">
+                <label for="email" class="form-label">ایمیل</label>
+                <input type="email" class="form-control" id="email" required>
+              </div>
+              <div class="col-12">
+                <label for="message" class="form-label">پیام</label>
+                <textarea class="form-control" id="message" rows="4" required></textarea>
+              </div>
+              <div class="col-12 d-flex gap-2">
+                <button class="btn btn-primary" type="submit">ارسال پیام</button>
+                <button class="btn btn-outline-light" type="reset">پاک‌کردن</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-4 text-center">
+    <div class="container small text-white-50">
+      ساخته‌شده با Bootstrap 5 — © <span id="year"></span> <br> محمد طرفی
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="position-fixed bottom-0 start-0 p-3" style="z-index: 1080;">
+    <div id="liveToast" class="toast align-items-center text-bg-dark border-0" role="status" aria-live="polite" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body">
+          پیامت ارسال شد! به‌زودی با شما تماس می‌گیرم.
+        </div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // سال فوتر
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // ارسال فرم نمایشی + Toast
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      const toast = new bootstrap.Toast(document.getElementById('liveToast'));
+      toast.show();
+      form.reset();
+    });
+  </script>
+</body>
+</html>
